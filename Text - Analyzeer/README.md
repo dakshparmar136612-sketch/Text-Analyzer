@@ -1,4 +1,4 @@
-# Text File Analyzer - Version 3 (dataclass + pathlib)
+# Text File Analyzer 
 
 A menu-driven Python program that reads a text file, backs it up, analyses its words, extracts email IDs with a regular expression and saves a timestamped report.
 
