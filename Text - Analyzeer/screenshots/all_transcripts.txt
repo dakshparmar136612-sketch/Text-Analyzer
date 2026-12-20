@@ -1,0 +1,410 @@
+##### 01_display_and_backup
+Enter file name:
+>> sample.txt
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 1
+
+--- sample.txt ---
+Python is easy. Python is powerful. Many students learn Python as their first programming language because the syntax is simple, readable and friendly.
+
+Text files are everywhere: logs, notes, reports and emails. A good program should read a file, count its words and save the results without damaging the original file. Always make a backup first!
+
+Contact: info@example.com for course details. For help with assignments, write to support@python-learners.org or to Jane.Doe99@mail.example.co.in. You can also reach info@example.com again, "any time".
+
+"Practice, practice, practice," said the teacher. Python rewards practice: the more you write, the better you become.
+--- end of file ---
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 2
+Enter backup file name:
+>> sample_backup.txt
+Backup saved as 'sample_backup.txt'.
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 0
+Thank you for using Text File Analyzer.
+
+
+##### 02_file_statistics
+Enter file name:
+>> sample.txt
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 3
+Lines      : 7
+Words      : 92
+Characters : 671
+Longest word        : programming
+Average word length : 4.96
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 0
+Thank you for using Text File Analyzer.
+
+
+##### 03_unique_words
+Enter file name:
+>> sample.txt
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 4
+a, again, also, always, and, any, are, as, assignments, backup, because,
+become, better, can, contact, count, course, damaging, details, easy, emails,
+everywhere, file, files, first, for, friendly, good, help, is, its, language,
+learn, logs, make, many, more, notes, or, original, powerful, practice,
+program, programming, python, reach, read, readable, reports, results,
+rewards, said, save, should, simple, students, syntax, teacher, text, the,
+their, time, to, with, without, words, write, you
+(68 unique words)
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 0
+Thank you for using Text File Analyzer.
+
+
+##### 04_word_frequency_top5
+Enter file name:
+>> sample.txt
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 5
+Word                Count
+a                   3
+again               1
+also                1
+always              1
+and                 3
+any                 1
+are                 1
+as                  1
+assignments         1
+backup              1
+because             1
+become              1
+better              1
+can                 1
+contact             1
+count               1
+course              1
+damaging            1
+details             1
+easy                1
+emails              1
+everywhere          1
+file                2
+files               1
+first               2
+for                 2
+friendly            1
+good                1
+help                1
+is                  3
+its                 1
+language            1
+learn               1
+logs                1
+make                1
+many                1
+more                1
+notes               1
+or                  1
+original            1
+powerful            1
+practice            4
+program             1
+programming         1
+python              4
+reach               1
+read                1
+readable            1
+reports             1
+results             1
+rewards             1
+said                1
+save                1
+should              1
+simple              1
+students            1
+syntax              1
+teacher             1
+text                1
+the                 6
+their               1
+time                1
+to                  2
+with                1
+without             1
+words               1
+write               2
+you                 3
+
+Top 5 most frequent words:
+1. the - 6
+2. practice - 4
+3. python - 4
+4. a - 3
+5. and - 3
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 0
+Thank you for using Text File Analyzer.
+
+
+##### 05_search_word
+Enter file name:
+>> sample.txt
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 6
+Enter word:
+>> Python
+'python' occurs 4 times.
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 6
+Enter word:
+>> java
+'java' occurs 0 times.
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 0
+Thank you for using Text File Analyzer.
+
+
+##### 06_emails_report_invalid_choice
+Enter file name:
+>> sample.txt
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 7
+info@example.com
+support@python-learners.org
+Jane.Doe99@mail.example.co.in
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 8
+Report saved as 'reports/report_20261220_063239.txt'.
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 9
+Invalid choice. Please enter a number from 0 to 8.
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> abc
+Invalid choice. Please enter a number from 0 to 8.
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 0
+Thank you for using Text File Analyzer.
+
+
+##### 07_wrong_name_empty_file_no_overwrite
+Enter file name:
+>> missing.txt
+Error: file 'missing.txt' was not found.
+Enter file name (or q to quit):
+>> empty.txt
+Error: 'empty.txt' is empty. Please choose another file.
+Enter file name (or q to quit):
+>> sample.txt
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 2
+Enter backup file name:
+>> sample.txt
+Backup failed: The backup name must be different from the original file name.
+
+===== TEXT FILE ANALYZER =====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>> 0
+Thank you for using Text File Analyzer.

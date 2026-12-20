@@ -1,0 +1,7 @@
+Python is easy. Python is powerful. Many students learn Python as their first programming language because the syntax is simple, readable and friendly.
+
+Text files are everywhere: logs, notes, reports and emails. A good program should read a file, count its words and save the results without damaging the original file. Always make a backup first!
+
+Contact: info@example.com for course details. For help with assignments, write to support@python-learners.org or to Jane.Doe99@mail.example.co.in. You can also reach info@example.com again, "any time".
+
+"Practice, practice, practice," said the teacher. Python rewards practice: the more you write, the better you become.

@@ -1,0 +1,96 @@
+TEXT FILE ANALYZER - REPORT
+========================================
+Generated on : 20-12-2026 06:32:39
+Source file  : sample.txt
+
+FILE STATISTICS
+Lines               : 7
+Words               : 92
+Characters          : 671
+Longest word        : programming
+Average word length : 4.96
+
+UNIQUE WORDS (68)
+a, again, also, always, and, any, are, as, assignments, backup, because, become, better, can, contact, count, course, damaging, details, easy, emails, everywhere, file, files, first, for, friendly, good, help, is, its, language, learn, logs, make, many, more, notes, or, original, powerful, practice, program, programming, python, reach, read, readable, reports, results, rewards, said, save, should, simple, students, syntax, teacher, text, the, their, time, to, with, without, words, write, you
+
+WORD FREQUENCY
+a                   3
+again               1
+also                1
+always              1
+and                 3
+any                 1
+are                 1
+as                  1
+assignments         1
+backup              1
+because             1
+become              1
+better              1
+can                 1
+contact             1
+count               1
+course              1
+damaging            1
+details             1
+easy                1
+emails              1
+everywhere          1
+file                2
+files               1
+first               2
+for                 2
+friendly            1
+good                1
+help                1
+is                  3
+its                 1
+language            1
+learn               1
+logs                1
+make                1
+many                1
+more                1
+notes               1
+or                  1
+original            1
+powerful            1
+practice            4
+program             1
+programming         1
+python              4
+reach               1
+read                1
+readable            1
+reports             1
+results             1
+rewards             1
+said                1
+save                1
+should              1
+simple              1
+students            1
+syntax              1
+teacher             1
+text                1
+the                 6
+their               1
+time                1
+to                  2
+with                1
+without             1
+words               1
+write               2
+you                 3
+
+TOP 5 MOST FREQUENT WORDS
+1. the (6)
+2. practice (4)
+3. python (4)
+4. a (3)
+5. and (3)
+
+EMAIL IDS (3)
+info@example.com
+support@python-learners.org
+Jane.Doe99@mail.example.co.in
